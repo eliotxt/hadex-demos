@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leña Quieta, demo de Hadex</title>
+<meta name="description" content="Demostración de Hadex: página para un restaurante ficticio de barbacoa americana y brunch con patio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--hoja:#1f4030;--sombra:#142b20;--musgo:#8fae72;--papel:#dcbf8f;--luz:#f0f2e2;--brasa:#86210f;--carbon:#2a211b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--hoja);color:var(--luz);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--papel);outline-offset:3px}
+.aviso{background:var(--sombra);padding:.6rem 1.25rem;font-size:.875rem;text-align:center}
+.aviso p{margin:auto}
+.ancho{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+.entrada{display:grid;gap:2rem;padding-block:2.5rem 3.5rem;align-items:center}
+.entrada h1{font-size:clamp(2.9rem,12vw,5.5rem);margin-bottom:1.25rem}
+.acciones{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.3rem;border-radius:6px;font-weight:600;text-decoration:none;background:var(--papel);color:var(--carbon)}
+.boton.linea{background:none;color:var(--luz);box-shadow:inset 0 0 0 2px var(--musgo)}
+.plano{width:100%;height:auto;display:block}
+.plano text{font:600 15px Figtree,system-ui,sans-serif;fill:var(--luz)}
+.ruta{stroke-dasharray:1;stroke-dashoffset:0;animation:camina 2.2s ease-out}
+@keyframes camina{from{stroke-dashoffset:1}}
+.hora{background:var(--papel);color:var(--carbon);padding-block:3.5rem}
+.hora :focus-visible,.llegar :focus-visible{outline-color:var(--brasa)}
+.hora h2,.llegar h2{font-size:clamp(2rem,7vw,3.25rem)}
+.control{margin:1.75rem 0 2rem;max-width:38rem}
+.control label{display:block;font-weight:600}
+output{font-family:Caprasimo,Georgia,serif;font-size:2.5rem;color:var(--brasa);display:block;line-height:1.3}
+input[type=range]{width:100%;height:44px;accent-color:var(--brasa);margin:0}
+.extremos{display:flex;justify-content:space-between;font-size:.9375rem}
+.estado{margin-bottom:1.25rem;font-weight:600}
+.carta{list-style:none;margin:0;padding:0;display:grid;gap:0 3rem}
+.carta li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;padding:1rem 0;border-top:2px solid rgba(42,33,27,.25)}
+.carta h3{font-size:1.35rem}
+.carta p{grid-column:1/-1;margin-top:.25rem}
+.carta .no{opacity:.8}
+.llegar{background:var(--luz);color:var(--carbon);padding-block:3.5rem}
+.dos{display:grid;gap:2rem;margin-top:1.5rem}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 1rem}
+.llegar .boton{background:var(--brasa);color:#fff}
+#mensaje{margin-top:.75rem;min-height:1.6em}
+footer{background:var(--sombra);padding:1.75rem 0;font-size:.9375rem}
+.reserva{padding-block:3.5rem}
+.reserva h2{font-size:clamp(2rem,7vw,3.25rem);margin-bottom:.75rem}
+.campos{display:grid;gap:1rem;margin-top:1.5rem;max-width:44rem}
+.campos label{font-weight:600;display:grid;gap:.35rem}
+.campos select{font:inherit;min-height:48px;padding:.5rem .75rem;border:2px solid var(--musgo);border-radius:6px;background:var(--sombra);color:var(--luz);width:100%}
+.campos .boton{border:0;font:inherit;font-weight:600;cursor:pointer;justify-content:center}
+#resultado{margin-top:1.25rem;min-height:3.2em;font-weight:600}
+@media(min-width:800px){
+ .campos{grid-template-columns:repeat(3,1fr) auto;align-items:end}
+ .entrada{grid-template-columns:1.05fr 1fr;gap:3.5rem;padding-block:4rem 5rem}
+ .carta{grid-template-columns:1fr 1fr}
+ .dos{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.ruta{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="aviso"><p>Demostración de Hadex. El restaurante, los precios y la dirección son ficticios. No se toman reservas reales.</p></div>
+<main>
+<section class="entrada ancho">
+ <div>
+  <h1>Pasa hasta el fondo</h1>
+  <p>Detrás de una puerta verde hay un patio con helechos, mesas de madera y un ahumador encendido desde la madrugada. Brunch por la mañana, barbacoa americana hasta que se acabe.</p>
+  <div class="acciones"><a class="boton" href="#hora">Ver qué hay hoy</a><a class="boton linea" href="#reserva">Probar reserva</a></div>
+ </div>
+ <svg class="plano" viewBox="0 0 460 440" role="img" aria-label="Plano del local: de la calle se entra por la puerta verde, se sigue el pasillo y se llega al patio con el ahumador.">
+  <rect x="0" y="372" width="460" height="68" fill="#142b20"/>
+  <rect x="24" y="24" width="412" height="348" fill="#2b5540"/>
+  <rect x="50" y="50" width="360" height="190" rx="4" fill="#dcbf8f"/>
+  <rect x="190" y="236" width="66" height="136" fill="#dcbf8f"/>
+  <rect x="190" y="364" width="66" height="12" fill="#8fae72"/>
+  <g fill="#a87b47"><rect x="90" y="96" width="64" height="38" rx="3"/><rect x="90" y="166" width="64" height="38" rx="3"/><rect x="272" y="166" width="64" height="38" rx="3"/></g>
+  <g fill="#2a211b"><rect x="300" y="78" width="80" height="42" rx="20"/><rect x="364" y="62" width="12" height="24"/></g>
+  <circle cx="318" cy="99" r="8" fill="#a3301f"/>
+  <g fill="#3f7a4f" id="hojas">
+   <path d="M50 50c44 0 50 26 48 44-26 4-48-10-48-44Z"/><path d="M50 118c30 4 36 24 30 38-20-2-32-16-30-38Z"/><path d="M410 240c-42 0-52-24-48-42 26-4 48 10 48 42Z"/><path d="M200 50c8 30 28 36 44 30 0-18-16-32-44-30Z"/><path d="M50 240c0-36 24-46 42-42 4 24-10 42-42 42Z"/>
+  </g>
+  <path class="ruta" pathLength="1" d="M60 408H223V214C223 170 206 150 184 146" fill="none" stroke="#a3301f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="184" cy="146" r="8" fill="#a3301f"/>
+  <text x="268" y="412">La calle</text><text x="268" y="322">El pasillo</text><text x="40" y="322">Puerta verde</text>
+  <path d="M138 316L196 364" stroke="#f0f2e2" stroke-width="2"/>
+ </svg>
+</section>
+
+<section class="hora" id="hora"><div class="ancho">
+ <h2>¿A qué hora vienes?</h2>
+ <div class="control">
+  <label for="r">Mueve la hora y mira qué sale de la cocina</label>
+  <output id="o" for="r">13:00</output>
+  <input type="range" id="r" min="9" max="20" step="1" value="13">
+  <div class="extremos"><span>9:00</span><span>20:00</span></div>
+ </div>
+ <p class="estado" id="estado" aria-live="polite"></p>
+ <ul class="carta" id="carta"></ul>
+</div></section>
+
+<section class="reserva" id="reserva"><div class="ancho">
+ <h2>Prueba una reserva</h2>
+ <p>Es una simulación: no aparta una mesa, no pide tus datos y no guarda nada.</p>
+ <form class="campos" id="f" novalidate>
+  <label>Personas<select id="personas"><option value="">Elige</option><option>2</option><option>4</option><option>6</option><option>8</option></select></label>
+  <label>Día<select id="dia"><option value="">Elige</option><option>miércoles</option><option>jueves</option><option>viernes</option><option>sábado</option><option>domingo</option></select></label>
+  <label>Hora<select id="horario"><option value="">Elige</option><option>9:00</option><option>11:00</option><option>13:00</option><option>15:00</option><option>17:00</option><option>19:00</option></select></label>
+  <button class="boton">Simular reserva</button>
+ </form>
+ <p id="resultado" role="status"></p>
+</div></section>
+<section class="llegar" id="llegar"><div class="ancho">
+ <h2>Busca la puerta verde</h2>
+ <div class="dos">
+  <dl><dt>Dirección</dt><dd>Calle Ejemplo 000, Ciudad de México</dd><dt>Horario</dt><dd>Miércoles a domingo, de 9:00 a 21:00</dd><dt>Mascotas</dt><dd>Bienvenidas en el patio</dd></dl>
+  <div><p>No hay letrero en la fachada. Toca la campana, cruza el pasillo y alguien te lleva a tu mesa.</p>
+   <div class="acciones"><button class="boton" id="copiar" style="border:0;font:inherit;font-weight:600;cursor:pointer">Copiar dirección</button></div>
+   <p id="mensaje" role="status"></p></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="ancho"><p>Proyecto propio de Hadex, no es trabajo de un cliente. <a href="https://eliotxt.github.io/hadex-demos/">Ver otras demos</a></p></div></footer>
+<script>
+const platos=[
+ ["Pan francés con durazno","Mantequilla tostada y nuez",145,9,13],
+ ["Huevos con brisket","Brisket picado, papa y salsa verde",168,9,14],
+ ["Brisket por 200 g","Doce horas de humo, pepinillos y pan blanco",260,13,18],
+ ["Costilla de cerdo","Medio costillar con glaseado de piloncillo",295,13,20],
+ ["Mac and cheese","Tres quesos y costra de pan",120,12,20],
+ ["Pay de limón","Servido frío, para dos",110,9,20]
+];
+const r=document.getElementById('r'),$=i=>document.getElementById(i);
+function pinta(){
+ const h=+r.value,hay=p=>h>=p[3]&&h<=p[4];
+ $('o').textContent=h+':00';r.setAttribute('aria-valuetext',h+':00');
+ $('estado').textContent=platos.filter(hay).length+' de '+platos.length+' platos disponibles a las '+h+':00';
+ $('carta').innerHTML=[...platos].sort((a,b)=>hay(b)-hay(a)).map(p=>`<li class="${hay(p)?'':'no'}"><h3>${p[0]}</h3><strong>$${p[2]}</strong><p>${hay(p)?p[1]:(h<p[3]?'Sale a las '+p[3]+':00':'Se sirve hasta las '+p[4]+':00')}</p></li>`).join('');
+}
+r.addEventListener('input',pinta);pinta();
+$('copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('Calle Ejemplo 000, Ciudad de México');$('mensaje').textContent='Dirección copiada.'}catch{$('mensaje').textContent='No se pudo copiar. Selecciona la dirección y cópiala a mano.'}});
+$('f').addEventListener('submit',e=>{e.preventDefault();
+ const c=[['personas','cuántas personas son'],['dia','el día'],['horario','la hora']],falta=c.find(x=>!$(x[0]).value);
+ if(falta){$('resultado').textContent='Falta elegir '+falta[1]+'.';$(falta[0]).focus();return}
+ $('resultado').textContent='Simulación lista: mesa para '+$('personas').value+', '+$('dia').value+' a las '+$('horario').value+'. No se envió ni se guardó ninguna reserva.'});
+</script>
+</body>
+</html>
