@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  BORRADOR PENDIENTE DE REVISIÓN LEGAL (nota interna, no mostrar en la cara pública).
+  Estructura inspirada en la LFPDPPP. Antes de uso comercial lo debe revisar un abogado o contador. Puntos a confirmar:
+  - Datos del responsable (persona física, domicilio si se requiere) y nombre completo si procede.
+  - Plazos legales para responder solicitudes ARCO y autoridad competente vigente.
+  - Si hay transferencias adicionales o encargados nuevos (otro hosting, CRM, proveedor de bot).
+  - Redacción de la sección de almacenamiento local si se agregan herramientas.
+-->
+<title>Aviso de privacidad | Hadex</title>
+<meta name="description" content="Aviso de privacidad de Hadex: qué datos se usan, para qué, con quién se comparten y cómo ejercer tus derechos ARCO.">
+<link rel="canonical" href="https://vamp-on.github.io/hadex/aviso.html">
+<meta name="theme-color" content="#f5f8f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#071110" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Aviso de privacidad | Hadex">
+<meta property="og:description" content="Qué datos se usan, para qué, con quién se comparten y cómo ejercer tus derechos ARCO.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://vamp-on.github.io/hadex/aviso.html">
+<meta property="og:image" content="https://vamp-on.github.io/hadex/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hadex: sitios y automatizaciones para negocios locales">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='white' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>try{var p=JSON.parse(localStorage.getItem("hadex-prefs"));if(p&&(p.theme==="light"||p.theme==="dark"))document.documentElement.setAttribute("data-theme",p.theme)}catch(e){}</script>
+<style>
+:root{color-scheme:light dark;--bg:#f5f8f7;--surface:#fff;--surface-2:#ecf2f1;--ink:#0a1615;--muted:#44575a;--line:rgba(10,22,21,.12);--line-2:rgba(10,22,21,.24);--accent:#0f766e;--accent-ink:#fff;--accent-hi:#0b5a54;--deep:#04302c;--link:#0b5a54;--focus:#b45309;--tint:rgba(15,118,110,.09);--shadow-s:0 1px 2px rgba(10,22,21,.06);--shadow-m:0 1px 2px rgba(10,22,21,.05),0 14px 34px -14px rgba(10,22,21,.2);--r:20px;--font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071110;--surface:#0e1c1b;--surface-2:#132625;--ink:#e8f1ef;--muted:#9db4b1;--line:rgba(232,241,239,.11);--line-2:rgba(232,241,239,.24);--accent:#2dd4bf;--accent-ink:#03211e;--accent-hi:#5eead4;--link:#5eead4;--focus:#fbbf24;--tint:rgba(45,212,191,.1);--shadow-s:0 1px 2px rgba(0,0,0,.4);--shadow-m:0 1px 2px rgba(0,0,0,.4),0 16px 36px -14px rgba(0,0,0,.6)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#071110;--surface:#0e1c1b;--surface-2:#132625;--ink:#e8f1ef;--muted:#9db4b1;--line:rgba(232,241,239,.11);--line-2:rgba(232,241,239,.24);--accent:#2dd4bf;--accent-ink:#03211e;--accent-hi:#5eead4;--link:#5eead4;--focus:#fbbf24;--tint:rgba(45,212,191,.1);--shadow-s:0 1px 2px rgba(0,0,0,.4);--shadow-m:0 1px 2px rgba(0,0,0,.4),0 16px 36px -14px rgba(0,0,0,.6)}
+:root[data-theme=light]{color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.03em;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(2.35rem,6.2vw + .4rem,4.4rem);letter-spacing:-.04em;line-height:1.02}
+h2{font-size:clamp(1.8rem,3.4vw + .6rem,2.9rem)}
+h3{font-size:1.25rem;letter-spacing:-.02em;line-height:1.2}
+p{margin:0 0 1rem}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(72rem,100% - 2.5rem);margin-inline:auto}
+.saltar{position:absolute;left:1rem;top:-4rem;background:var(--ink);color:var(--bg);padding:.7rem 1.1rem;border-radius:10px;z-index:100;font-weight:600;text-decoration:none;transition:top .15s}
+.saltar:focus{top:1rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8125rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--link);margin:0 0 1rem}
+.eyebrow::before{content:"";width:1.6rem;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:.75rem 1.5rem;border-radius:999px;background:var(--accent);color:var(--accent-ink);font:600 1rem/1.2 var(--font);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent);text-decoration:none}
+.btn:active{transform:none}
+.btn.sec{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.sec:hover{border-color:var(--ink);box-shadow:none}
+.btn.sm{min-height:2.5rem;padding:.5rem 1.1rem;font-size:.9375rem}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-s)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.linkbtn:hover{color:var(--ink)}
+.ck-banner{position:fixed;z-index:90;left:1rem;bottom:1rem;width:min(34rem,100% - 2rem);padding:1.15rem 1.25rem;border-radius:20px;background:var(--surface);color:var(--ink);border:1px solid var(--line-2);box-shadow:0 20px 50px -16px rgba(0,0,0,.35);animation:ckin .5s ease both}
+@keyframes ckin{from{opacity:0;transform:translateY(14px)}}
+.ck-banner[hidden],.ck-ov[hidden]{display:none}
+.ck-banner p{margin:0 0 .9rem;font-size:.9375rem;line-height:1.5;color:var(--muted)}
+.ck-banner p strong{color:var(--ink)}
+.ck-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.ck-ov{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:1rem;background:rgba(3,14,13,.6);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.ck-dlg{width:min(34rem,100%);max-height:calc(100dvh - 2rem);overflow:auto;border-radius:24px;background:var(--surface);color:var(--ink);border:1px solid var(--line-2);box-shadow:0 30px 70px -20px rgba(0,0,0,.5);padding:1.6rem}
+.ck-dlg h2{font-size:1.5rem;margin-bottom:.5rem}
+.ck-dlg>p{color:var(--muted);font-size:.9688rem;margin:0 0 1.2rem}
+.ck-row{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.ck-row h3{font-size:1rem;letter-spacing:-.01em;margin:0 0 .25rem}
+.ck-row p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+.ck-tag{flex:none;font-size:.75rem;font-weight:700;color:var(--link);background:var(--tint);border-radius:99px;padding:.25rem .7rem;white-space:nowrap}
+.ck-sw{flex:none;position:relative;width:3rem;height:1.75rem;margin-top:.1rem}
+.ck-sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
+.ck-sw span{position:absolute;inset:0;border-radius:99px;background:var(--line-2);transition:background .2s}
+.ck-sw span::after{content:"";position:absolute;left:.2rem;top:.2rem;width:1.35rem;height:1.35rem;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.ck-sw input:checked+span{background:var(--accent)}
+.ck-sw input:checked+span::after{transform:translateX(1.25rem)}
+.ck-sw input:focus-visible+span{outline:3px solid var(--focus);outline-offset:3px}
+.ck-th{display:flex;gap:.4rem;margin-top:.7rem;flex-wrap:wrap}
+.ck-th label{position:relative}
+.ck-th input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.ck-th span{display:inline-block;padding:.4rem .9rem;border-radius:99px;border:1.5px solid var(--line-2);font-size:.875rem;font-weight:600}
+.ck-th input:checked+span{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.ck-th input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.ck-foot{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+@media (max-width:560px){.ck-banner{left:.6rem;right:.6rem;bottom:.6rem;width:auto}.ck-actions .btn{flex:1 1 auto}}
+
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(1.6) blur(14px);backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.logo{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo i{display:grid;place-items:center;width:2rem;height:2rem;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-style:normal}
+.progreso{position:fixed;inset:0 0 auto 0;height:3px;z-index:60;pointer-events:none}
+.progreso i{display:block;height:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0)}
+.cabeza{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.cabeza::before{content:"";position:absolute;inset:-30% -10% auto auto;width:42rem;height:42rem;background:radial-gradient(closest-side,var(--tint),transparent 70%);pointer-events:none}
+.cabeza .wrap{position:relative}
+.cabeza h1{font-size:clamp(2.2rem,5vw + .4rem,3.6rem)}
+.cabeza p{color:var(--muted);font-size:1.125rem;max-width:40rem;margin:1.2rem 0 0}
+.fecha{display:inline-block;margin-top:1.4rem;font-size:.875rem;font-weight:600;color:var(--link);background:var(--tint);border-radius:99px;padding:.35rem .9rem}
+.doc{display:grid;grid-template-columns:16rem 1fr;gap:clamp(2rem,6vw,5rem);padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,7vw,6rem);align-items:start}
+.indice{position:sticky;top:5.5rem}
+.indice h2{font-size:.8125rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.indice ol{list-style:none;margin:0;padding:0;display:grid;gap:.1rem;border-left:1px solid var(--line)}
+.indice a{display:block;padding:.45rem .9rem;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);text-decoration:none;font-size:.9375rem;line-height:1.35;transition:color .15s,border-color .15s}
+.indice a:hover{color:var(--ink)}
+.indice a[aria-current=true]{color:var(--ink);border-left-color:var(--accent);font-weight:600}
+.cuerpo{max-width:46rem;counter-reset:s}
+.cuerpo section{padding:0 0 2.6rem;margin-bottom:2.6rem;border-bottom:1px solid var(--line);scroll-margin-top:5.5rem;counter-increment:s}
+.cuerpo section:last-child{border:0;margin:0}
+.cuerpo h2{font-size:clamp(1.4rem,1.6vw + 1rem,1.9rem);margin-bottom:1rem;display:flex;gap:.8rem;align-items:baseline}
+.cuerpo h2::before{content:counter(s,decimal-leading-zero);font-size:.85rem;letter-spacing:.06em;color:var(--link);font-weight:700}
+.cuerpo p,.cuerpo li{color:var(--muted)}
+.cuerpo strong{color:var(--ink)}
+.cuerpo ul{padding-left:1.2rem;display:grid;gap:.4rem;margin:0 0 1rem}
+.cuerpo .caja{padding:1.2rem 1.4rem;border-radius:16px;background:var(--surface);border:1px solid var(--line);margin:1rem 0}
+.cuerpo .caja p:last-child{margin:0}
+.cuerpo .arco{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:1rem 0}
+.arco div{padding:1rem 1.2rem;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.arco b{display:block;color:var(--ink);margin-bottom:.2rem}
+.arco span{font-size:.9688rem;color:var(--muted)}
+.volver{display:inline-flex;gap:.4rem;margin-bottom:2rem;font-weight:600}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer a{color:var(--muted)}
+footer nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+@media (max-width:860px){.doc{grid-template-columns:1fr}.indice{position:static;padding:1.2rem;border:1px solid var(--line);border-radius:16px;background:var(--surface)}.cuerpo .arco{grid-template-columns:1fr}}
+@media print{.top,.progreso,.ck-banner,.ck-ov,.indice{display:none!important}.doc{display:block}}
+p,li{text-wrap:pretty}
+main p,main li{max-width:70ch}
+</style>
+</head>
+<body>
+<a class="saltar" href="#aviso">Saltar al contenido</a>
+<div class="progreso" aria-hidden="true"><i></i></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Hadex, ir al inicio"><i aria-hidden="true">H</i>Hadex</a>
+  <a class="btn sec sm" href="index.html">Volver al portafolio</a>
+</div></header>
+
+<div class="cabeza"><div class="wrap">
+  <p class="eyebrow">Privacidad</p>
+  <h1>Aviso de privacidad</h1>
+  <p>Aquí te explico qué datos uso cuando me escribes, para qué los uso, con quién se comparten y cómo puedes pedir que los corrija o los borre.</p>
+  <span class="fecha">Última actualización: 2026-12-08</span>
+</div></div>
+
+<div class="wrap doc">
+  <nav class="indice" aria-label="Índice del aviso">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#responsable">Responsable</a></li>
+      <li><a href="#datos">Datos que se recaban</a></li>
+      <li><a href="#finalidades">Finalidades</a></li>
+      <li><a href="#transferencias">Transferencias y encargados</a></li>
+      <li><a href="#conservacion">Conservación</a></li>
+      <li><a href="#arco">Derechos ARCO</a></li>
+      <li><a href="#revocacion">Revocación</a></li>
+      <li><a href="#almacenamiento">Cookies y almacenamiento</a></li>
+      <li><a href="#salud">Datos de salud</a></li>
+      <li><a href="#cambios">Cambios al aviso</a></li>
+    </ol>
+  </nav>
+
+  <main id="aviso" class="cuerpo">
+    <section id="responsable">
+      <h2>Responsable</h2>
+      <p>El responsable del tratamiento de tus datos personales es <strong>Hadex</strong> (alias de marca de quien opera este sitio).</p>
+      <div class="caja"><p><strong>Contacto:</strong> <a href="mailto:romeroa6550@gmail.com">romeroa6550@gmail.com</a> o WhatsApp <a href="https://wa.me/525559463009?text=Hola%20Hadex%2C%20tengo%20una%20duda%20sobre%20el%20aviso%20de%20privacidad." rel="noopener">55 5946 3009</a>.</p></div>
+    </section>
+
+    <section id="datos">
+      <h2>Datos que se recaban</h2>
+      <p>Este sitio no tiene formularios ni cuentas de usuario. Solo trato los datos que tú me mandas por WhatsApp o por correo:</p>
+      <ul><li>Tu nombre, si lo compartes.</li><li>Tu número de teléfono o tu correo, con el que me escribes.</li><li>El contenido de tu mensaje, incluidos los datos de tu negocio que decidas compartir.</li></ul>
+      <p>No te pido más datos de los necesarios para responderte y cotizarte.</p>
+    </section>
+
+    <section id="finalidades">
+      <h2>Finalidades</h2>
+      <p><strong>Finalidades primarias</strong> (necesarias para atender tu solicitud):</p>
+      <ul><li>Responder tus mensajes y dudas.</li><li>Darte seguimiento y enviarte la cotización o propuesta que me pidas.</li><li>Si contratas un servicio, coordinar el trabajo y la entrega.</li></ul>
+      <p>No uso tus datos para publicidad ni para crear perfiles, y no tengo finalidades secundarias.</p>
+    </section>
+
+    <section id="transferencias">
+      <h2>Transferencias y encargados</h2>
+      <p>No vendo tus datos. Solo intervienen los servicios necesarios para poder atenderte:</p>
+      <ul>
+        <li><strong>WhatsApp (Meta):</strong> procesa los mensajes que me envías por ese medio, según sus propias condiciones y su aviso de privacidad.</li>
+        <li><strong>Correo electrónico:</strong> el proveedor de mi cuenta de correo procesa los mensajes que me envías por ahí.</li>
+        <li><strong>Hosting (GitHub Pages):</strong> este sitio se aloja ahí. Como cualquier servicio de hosting, puede registrar datos técnicos de conexión, como la dirección IP, según sus propias políticas. Yo no recibo ni uso esos datos.</li>
+      </ul>
+      <p>No hago otras transferencias de tus datos, salvo que una autoridad competente lo requiera conforme a la ley.</p>
+    </section>
+
+    <section id="conservacion">
+      <h2>Conservación</h2>
+      <p>Conservo tu conversación solo el tiempo necesario para atender tu solicitud y, si contratas, para dar soporte a la entrega. Cuando ya no sea necesaria, la borro. Puedes pedirme antes que la borre.</p>
+    </section>
+
+    <section id="arco">
+      <h2>Derechos ARCO</h2>
+      <p>Tienes derecho a:</p>
+      <div class="arco">
+        <div><b>Acceso</b><span>Saber qué datos tuyos tengo y cómo los uso.</span></div>
+        <div><b>Rectificación</b><span>Corregir datos incorrectos o incompletos.</span></div>
+        <div><b>Cancelación</b><span>Pedir que borre tus datos.</span></div>
+        <div><b>Oposición</b><span>Pedir que deje de usar tus datos para una finalidad.</span></div>
+      </div>
+      <p><strong>Cómo ejercerlos:</strong> escríbeme a <a href="mailto:romeroa6550@gmail.com">romeroa6550@gmail.com</a> o por WhatsApp al 55 5946 3009. Indica tu nombre, cómo te escribiste conmigo, qué derecho quieres ejercer y una descripción clara de tu solicitud. Te responderé por el mismo medio.</p>
+    </section>
+
+    <section id="revocacion">
+      <h2>Revocación del consentimiento</h2>
+      <p>Puedes retirar tu consentimiento para el uso de tus datos en cualquier momento, escribiéndome por los mismos medios. Algunos servicios pueden dejar de prestarse si retiras datos que son necesarios para ellos.</p>
+    </section>
+
+    <section id="almacenamiento">
+      <h2>Cookies y almacenamiento local</h2>
+      <p><strong>Este sitio no usa cookies de seguimiento, analítica ni publicidad,</strong> y no carga recursos de terceros.</p>
+      <p>Si aceptas, guarda en tu navegador (localStorage, no cookies) dos cosas: que ya respondiste el aviso de preferencias y tu elección de tema claro, oscuro o automático. Si eliges "Solo necesarias", se guarda únicamente que ya respondiste.</p>
+      <p>Puedes cambiar tu elección cuando quieras con <button type="button" class="linkbtn" data-open-prefs hidden>Preferencias de cookies</button><span class="js-no">el botón "Preferencias de cookies" del pie (requiere JavaScript)</span>, o borrar los datos del sitio desde tu navegador.</p>
+    </section>
+
+    <section id="salud">
+      <h2>Datos de salud y de pacientes</h2>
+      <p>No necesito, no recabo ni guardo datos de salud ni datos de pacientes. Por favor no los compartas conmigo. Si eres un negocio de salud, el manejo de lo que tus clientes o pacientes te escriben es tu responsabilidad.</p>
+    </section>
+
+    <section id="cambios">
+      <h2>Cambios al aviso</h2>
+      <p>Este aviso puede cambiar. Publicaré la versión vigente en esta misma página, con su fecha de actualización.</p>
+      <p><strong>Última actualización: 2026-12-08.</strong></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Hadex · Sitios y automatizaciones para negocios locales · 2026</span>
+    <nav aria-label="Pie"><a href="index.html">Inicio</a><a href="paquetes.html">Paquetes</a><button type="button" class="linkbtn" data-open-prefs hidden>Preferencias de cookies</button></nav>
+  </div>
+</footer>
+<script>
+(function(){
+  var pg=document.querySelector(".progreso i"),tk=false;
+  function prog(){var h=document.documentElement.scrollHeight-innerHeight;pg.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")";tk=false}
+  addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(prog)}},{passive:true});prog();
+  var ln={};document.querySelectorAll('.indice a').forEach(function(a){ln[a.getAttribute("href").slice(1)]=a});
+  if("IntersectionObserver" in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){Object.keys(ln).forEach(function(k){ln[k].removeAttribute("aria-current")});ln[x.target.id].setAttribute("aria-current","true")}})},{rootMargin:"-20% 0px -70% 0px"});
+    document.querySelectorAll(".cuerpo section").forEach(function(s){so.observe(s)});
+  }
+})();
+</script>
+<script>
+(function(){
+var KEY="hadex-prefs",root=document.documentElement,banner,ov,last,saved=null;
+function rd(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
+function wr(o){try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+function theme(t){if(t==="light"||t==="dark")root.setAttribute("data-theme",t);else root.removeAttribute("data-theme")}
+function cur(){return root.getAttribute("data-theme")||"auto"}
+saved=rd();
+var b=document.createElement("div");
+b.className="ck-banner";b.id="ck-banner";b.hidden=true;b.setAttribute("role","region");b.setAttribute("aria-label","Aviso de almacenamiento y preferencias");
+b.innerHTML='<p><strong>Este sitio no usa cookies de seguimiento.</strong> Solo guarda en tu navegador, si aceptas, tu preferencia de tema claro/oscuro. <a href="aviso.html#almacenamiento">Más en el aviso de privacidad</a>.</p><div class="ck-actions"><button type="button" class="btn sm" data-a="all">Aceptar</button><button type="button" class="btn sm sec" data-a="nec">Solo necesarias</button><button type="button" class="btn sm sec" data-a="cfg">Configurar</button></div>';
+var o=document.createElement("div");
+o.className="ck-ov";o.hidden=true;
+o.innerHTML='<div class="ck-dlg" role="dialog" aria-modal="true" aria-labelledby="ck-t" aria-describedby="ck-d"><h2 id="ck-t">Preferencias</h2><p id="ck-d">Este sitio no usa cookies de seguimiento, analítica ni publicidad. Aquí decides qué se guarda en tu navegador.</p>'+
+'<div class="ck-row"><div><h3>Recordar esta elección</h3><p>Guarda en tu navegador (localStorage, sin cookies) que ya respondiste este aviso.</p></div><span class="ck-tag">Necesario</span></div>'+
+'<div class="ck-row"><div><h3 id="ck-rt">Recordar mi tema</h3><p>Guarda tu preferencia de tema claro u oscuro para la próxima visita.</p><div class="ck-th" role="radiogroup" aria-label="Tema"><label><input type="radio" name="ck-theme" value="auto"><span>Automático</span></label><label><input type="radio" name="ck-theme" value="light"><span>Claro</span></label><label><input type="radio" name="ck-theme" value="dark"><span>Oscuro</span></label></div></div><label class="ck-sw"><input type="checkbox" id="ck-rem" aria-labelledby="ck-rt"><span></span></label></div>'+
+'<div class="ck-row"><div><h3>Seguimiento y analítica</h3><p>No se usan. No hay cookies de terceros ni píxeles.</p></div><span class="ck-tag">No se usa</span></div>'+
+'<div class="ck-foot"><button type="button" class="btn sm" data-a="save">Guardar preferencias</button><button type="button" class="btn sm sec" data-a="nec2">Solo necesarias</button><button type="button" class="btn sm sec" data-a="close">Cerrar</button></div></div>';
+document.body.appendChild(b);document.body.appendChild(o);
+banner=b;ov=o;
+function radios(){return ov.querySelectorAll('input[name="ck-theme"]')}
+function openP(){last=document.activeElement;var t=cur();radios().forEach(function(r){r.checked=r.value===t});ov.querySelector("#ck-rem").checked=!!(saved&&saved.choice==="all"&&saved.theme);ov.hidden=false;ov.querySelector("input:checked").focus()}
+function closeP(){ov.hidden=true;if(last&&last.focus)last.focus()}
+function save(choice,t){saved=choice==="all"?{v:1,choice:"all",theme:t||"auto"}:{v:1,choice:"necessary"};wr(saved);banner.hidden=true}
+radios().forEach(function(r){r.addEventListener("change",function(){theme(r.value)})});
+function act(a){
+  if(a==="all")save("all",cur());
+  else if(a==="nec"||a==="nec2"){save("necessary");theme(null);if(a==="nec2")closeP()}
+  else if(a==="cfg")openP();
+  else if(a==="save"){var t=ov.querySelector("input:checked").value;ov.querySelector("#ck-rem").checked?save("all",t):(save("necessary"),theme(t));closeP()}
+  else if(a==="close")closeP();
+}
+document.addEventListener("click",function(e){
+  var x=e.target.closest("[data-a]");if(x&&(banner.contains(x)||ov.contains(x))){act(x.getAttribute("data-a"));return}
+  if(e.target.closest("[data-open-prefs]")){openP();return}
+  if(e.target===ov)closeP();
+});
+document.addEventListener("keydown",function(e){
+  if(ov.hidden)return;
+  if(e.key==="Escape"){closeP();return}
+  if(e.key==="Tab"){var f=ov.querySelectorAll("button,input,a[href]"),a=f[0],z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+document.querySelectorAll(".js-no").forEach(function(x){x.hidden=true});
+document.querySelectorAll("[data-open-prefs]").forEach(function(x){x.hidden=false});
+if(!saved)banner.hidden=false;
+})();
+
+</script>
+</body>
+</html>
